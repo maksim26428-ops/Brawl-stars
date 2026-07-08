@@ -1,0 +1,6 @@
+{
+  "name": "BS Box Simulator",
+  "description": "Симулятор открытия ящиков из Brawl Stars",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
